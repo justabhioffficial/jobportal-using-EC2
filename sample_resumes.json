@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Abhishek Kumar",
+    "skills": ["Operating Systems"],
+    "class_10": 85,
+    "class_12": 88,
+    "certifications": ["Linux Basics"],
+    "experience": ["Junior System Administrator"]
+  },
+  {
+    "name": "Alice Johnson",
+    "skills": ["Python", "SQL", "Machine Learning", "TensorFlow", "Flask", "AWS"],
+    "class_10": 92,
+    "class_12": 94,
+    "certifications": ["AWS Solutions Architect", "Python Professional"],
+    "experience": ["Senior Python Developer", "ML Engineer"]
+  },
+  {
+    "name": "Bob Smith",
+    "skills": ["Java", "Spring Boot", "AWS", "Docker", "REST API", "Kubernetes"],
+    "class_10": 88,
+    "class_12": 90,
+    "certifications": ["AWS Certified Developer", "Kubernetes Certified"],
+    "experience": ["Senior Java Developer", "Backend Engineer"]
+  },
+  {
+    "name": "David Brown",
+    "skills": ["React", "JavaScript", "Node.js", "MongoDB", "HTML", "CSS"],
+    "class_10": 86,
+    "class_12": 89,
+    "certifications": ["React Certification", "Full Stack Developer"],
+    "experience": ["Frontend Developer", "Full Stack Engineer"]
+  },
+  {
+    "name": "Grace Lee",
+    "skills": ["Azure", "C#", "Entity Framework", "SQL Server", "ASP.NET", "Microservices"],
+    "class_10": 90,
+    "class_12": 92,
+    "certifications": ["Azure Solutions Architect", "C# Professional"],
+    "experience": ["Senior .NET Developer", "Cloud Architect"]
+  },
+  {
+    "name": "Henry Martinez",
+    "skills": ["Python", "Machine Learning", "Deep Learning", "PyTorch", "NLP", "Computer Vision"],
+    "class_10": 91,
+    "class_12": 93,
+    "certifications": ["Data Science Professional", "ML Engineer"],
+    "experience": ["Senior Data Scientist", "ML Research Engineer"]
+  }
+]
